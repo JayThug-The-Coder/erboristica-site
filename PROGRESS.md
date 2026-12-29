@@ -34,9 +34,12 @@
 - [x] **Rosa Essenziale eliminata** (crema e olio corpo): dati, testi, ricerca, sitemap; i vecchi URL `/product/...` puntano alla linea Estratti. Estratti ora ha 14 prodotti.
 - [x] **Card di linea** (tutte le linee L'Erboristica): `images.card`, prodotti alla stessa scala e sulla stessa base; 4 per fila, card più basse, entrano in una schermata da 680 px.
 - [x] **Foto texture** (`images.texture`, 68 prodotti, dallo shop): nella card al passaggio del cursore o con lo scorrimento del dito; in `prodotto.html` con le freccine.
-- [x] **Purysens**: foto di linea dello shop (azzurro più grigio) in `immagini/purysens/{card,cover,hero}.jpg` (`?v=2`); titolo chiaro e velo più scuro su mobile in `linea.html`. Le foto dei singoli prodotti erano già quelle dello shop.
+- [x] **Purysens**: foto di linea dello shop (azzurro più grigio) in `immagini/purysens/{card,cover,hero}.jpg` (`?v=2`); titolo chiaro su desktop in `linea.html`. Le foto dei singoli prodotti erano già quelle dello shop.
 - [x] Tolto "Miele e Camomilla" / "Honey and Chamomile" dal testo della linea Estratti (`data.js`).
 - [x] **Bug card**: dopo il passaggio del cursore restava la texture. Causa: `[data-reveal].is-visible img { opacity: 1 }` in `tokens.css` vince sui selettori a una o due classi; le foto sovrapposte dentro un `data-reveal` vanno nascoste con un selettore più specifico.
+- [x] **Illumià**: foto di linea dello shop (sfondo crema chiaro) in `immagini/illumia/{card,hero}.jpg`, `?v=2`; su desktop velo caldo più deciso e titolo chiaro.
+- [x] **Uomo**: foto di linea dello shop (sfondo blu invece che verde petrolio); titolo chiaro su desktop. Per Uomo e Purysens `hero.jpg` è la `hero-wide.jpg` dello shop (`?v=3`): su desktop l'altezza della testata segue la larghezza, così il testo non tocca i flaconi.
+- [x] **Testata di linea su telefono/tablet** (`linee/linea.html`, sotto 1280 px, tutte le linee L'Erboristica): come sullo shop, foto intera sopra senza velo e testo scuro sotto; barra in alto color linea. Desktop invariato.
 - [x] Conteggio prodotti in `linee/erboristica.html` letto da `data-inline.js` (prima dai dati vecchi di `data.js`: Estratti risultava 5).
 
 **Decisione:** le card usano un file a parte (`card.webp`) e non `hero.webp`. Perché: le hero hanno scale e orizzonti diversi e con il solo CSS non si allineano. Le card vengono da `erboristica-shop/tools/build_cards.py`; quelle Antietà sono ritagli della hero.

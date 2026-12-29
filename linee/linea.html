@@ -20,7 +20,7 @@
   var seg=({innovation:'mineral-infusions'})[id]||id;
   if(/^[a-z-]+$/.test(seg)){
     var l=document.createElement('link');
-    l.rel='preload'; l.as='image'; l.href='../immagini/'+seg+'/hero.jpg'+(/^(estratti|mineral-infusions|purysens)$/.test(seg)?'?v=2':''); l.setAttribute('fetchpriority','high');
+    l.rel='preload'; l.as='image'; l.href='../immagini/'+seg+'/hero.jpg'+(/^(purysens|uomo)$/.test(seg)?'?v=3':/^(estratti|mineral-infusions|illumia)$/.test(seg)?'?v=2':''); l.setAttribute('fetchpriority','high');
     document.head.appendChild(l);
   }
 }catch(e){}})();
@@ -131,11 +131,16 @@
   text-shadow: 0 2px 30px rgba(0,0,0,.45);
 }
 .lh h1 em { font-style: italic; color: var(--gold); }
-body.theme-line-estratti .lh h1 em { color: #f3eee4; }
-body.theme-line-purysens .lh h1 em { color: #e8f0f8; }
-@media (max-width: 700px) {
-  body.theme-line-purysens .lh__bg img { object-position: 66% center; }
-  body.theme-line-purysens .lh__overlay { background: linear-gradient(to top, rgba(18,30,42,.78), rgba(18,30,42,.6)); }
+@media (min-width: 1280px) {
+  body.theme-line-estratti .lh h1 em { color: #f3eee4; }
+  body.theme-line-purysens .lh h1 em { color: #e8f0f8; }
+  body.theme-line-uomo .lh h1 em { color: #dbe6ff; }
+  body.theme-line-illumia .lh h1 em { color: #f0dfa8; }
+  body.theme-line-illumia .lh__overlay { background: linear-gradient(to right, rgba(48,34,14,.86) 0%, rgba(48,34,14,.74) 30%, rgba(48,34,14,.4) 44%, transparent 60%); }
+  body.theme-line-illumia .lh__inner > div { max-width: min(560px, 34vw); }
+  /* Foto larghe: altezza legata alla larghezza, cosi i prodotti restano a destra del testo. */
+  body.theme-line-purysens .lh, body.theme-line-uomo .lh { min-height: clamp(560px, 48.5vw, 100svh); padding-bottom: 40px; }
+  body.theme-line-purysens .lh__inner > div, body.theme-line-uomo .lh__inner > div { max-width: min(560px, 34vw); }
 }
 
 .lh__tagline {
@@ -228,6 +233,32 @@ body.theme-line-purysens .lh h1 em { color: #e8f0f8; }
   background: var(--gold);
   flex-shrink: 0;
   opacity: .6;
+}
+
+/* Telefono e tablet: foto intera sopra, testo sotto sul colore della linea. */
+@media (max-width: 1279px) {
+  /* !important: tokens.css impone un padding a tutte le section su mobile. */
+  section.lh {
+    display: block;
+    min-height: 0;
+    padding: 76px 0 0 !important;
+  }
+  .lh__bg { position: relative; inset: auto; width: 100%; aspect-ratio: 5 / 4; max-height: 62svh; }
+  .lh__overlay, .lh__noise { display: none; }
+  .lh__inner { padding: 30px 22px 40px; }
+  .lh__inner > div { max-width: 100%; }
+  .lh h1, .lh__tagline { text-shadow: none; }
+  .lh h1, .lh__meta-item b { color: var(--ink); }
+  .lh__tagline { color: rgba(26,26,26,.85); }
+  .lh__desc { color: rgba(26,26,26,.86); }
+  .lh__breadcrumb, .lh__meta-item, .lh__benefits li { color: rgba(26,26,26,.62); }
+  .lh__breadcrumb a:hover { color: var(--ink); }
+  .lh__benefits { border-top-color: rgba(26,26,26,.12); }
+  .lh__benefits li { border-bottom-color: rgba(26,26,26,.1); }
+  .topbar.topbar--light:not(.topbar--menu-open) { background: var(--topbar-bg, var(--cream)); color: var(--ink); }
+}
+@media (min-width: 601px) and (max-width: 1279px) {
+  .lh__bg { aspect-ratio: 16 / 9; max-height: 70svh; }
 }
 
 /* Linea Antietà — verde giada campionato dal packaging (effetto chiaro stile Everby) */
@@ -1042,11 +1073,11 @@ body.theme-line-antieta {
       cocco:      '../immagini/cocco/hero.jpg',
       mandorle:   '../immagini/mandorle/hero.jpg',
       antieta:    '../immagini/antieta/hero.jpg',
-      illumia:    '../immagini/illumia/hero.jpg',
-      purysens:   '../immagini/purysens/hero.jpg?v=2',
+      illumia:    '../immagini/illumia/hero.jpg?v=2',
+      purysens:   '../immagini/purysens/hero.jpg?v=3',
       nutra:      '../immagini/nutra/hero.jpg',
       estratti:   '../immagini/estratti/hero.jpg?v=2',
-      uomo:       '../immagini/uomo/hero.jpg',
+      uomo:       '../immagini/uomo/hero.jpg?v=3',
       innovation: '../immagini/mineral-infusions/hero.jpg?v=2',
     };
     const heroImgUrl = HERO_IMGS[lineId];
