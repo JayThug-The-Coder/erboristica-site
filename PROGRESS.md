@@ -40,6 +40,7 @@
 - [x] **Illumià**: foto di linea dello shop (sfondo crema chiaro) in `immagini/illumia/{card,hero}.jpg`, `?v=2`; su desktop velo caldo più deciso e titolo chiaro.
 - [x] **Uomo**: foto di linea dello shop (sfondo blu invece che verde petrolio); titolo chiaro su desktop. Per Uomo e Purysens `hero.jpg` è la `hero-wide.jpg` dello shop (`?v=3`): su desktop l'altezza della testata segue la larghezza, così il testo non tocca i flaconi.
 - [x] **Testata di linea su telefono/tablet** (`linee/linea.html`, sotto 1280 px, tutte le linee L'Erboristica): come sullo shop, foto intera sopra senza velo e testo scuro sotto; barra in alto color linea. Desktop invariato.
+- [x] **Azienda, foto del tubo in linea** (`immagini/azienda/natura-cosmetica.webp`): base della macchina ripulita, dischi bianchi e piatto in acciaio. Il `.jpg` omonimo, non usato, è ancora la foto originale.
 - [x] Conteggio prodotti in `linee/erboristica.html` letto da `data-inline.js` (prima dai dati vecchi di `data.js`: Estratti risultava 5).
 
 **Decisione:** le card usano un file a parte (`card.webp`) e non `hero.webp`. Perché: le hero hanno scale e orizzonti diversi e con il solo CSS non si allineano. Le card vengono da `erboristica-shop/tools/build_cards.py`; quelle Antietà sono ritagli della hero.
