@@ -327,6 +327,8 @@
       ],
       "images": {
         "hero": "immagini/antieta/contorno-occhi/hero.webp",
+        "card": "immagini/antieta/contorno-occhi/card.webp",
+        "texture": "immagini/antieta/contorno-occhi/texture.webp",
         "detail_1": "immagini/antieta/contorno-occhi/det-01.webp",
         "detail_2": "immagini/antieta/contorno-occhi/det-02.webp"
       },
@@ -366,6 +368,8 @@
       ],
       "images": {
         "hero": "immagini/antieta/crema-viso-giorno/hero.webp",
+        "card": "immagini/antieta/crema-viso-giorno/card.webp",
+        "texture": "immagini/antieta/crema-viso-giorno/texture.webp",
         "detail_1": "immagini/antieta/crema-viso-giorno/det-01.webp",
         "detail_2": "immagini/antieta/crema-viso-giorno/det-02.webp"
       },
@@ -406,6 +410,8 @@
       ],
       "images": {
         "hero": "immagini/antieta/detergente-struccante/hero.webp",
+        "card": "immagini/antieta/detergente-struccante/card.webp",
+        "texture": "immagini/antieta/detergente-struccante/texture.webp",
         "detail_1": "immagini/antieta/detergente-struccante/det-01.webp",
         "detail_2": "immagini/antieta/detergente-struccante/det-02.webp"
       },
@@ -444,6 +450,8 @@
       ],
       "images": {
         "hero": "immagini/antieta/fiale-concentrato-rimpolpante/hero.webp",
+        "card": "immagini/antieta/fiale-concentrato-rimpolpante/card.webp",
+        "texture": "immagini/antieta/fiale-concentrato-rimpolpante/texture.webp",
         "detail_1": "immagini/antieta/fiale-concentrato-rimpolpante/det-01.webp",
         "detail_2": "immagini/antieta/fiale-concentrato-rimpolpante/det-02.webp"
       },
@@ -482,6 +490,8 @@
       ],
       "images": {
         "hero": "immagini/antieta/siero-viso-acido-ialuronico/hero.webp",
+        "card": "immagini/antieta/siero-viso-acido-ialuronico/card.webp",
+        "texture": "immagini/antieta/siero-viso-acido-ialuronico/texture.webp",
         "detail_1": "immagini/antieta/siero-viso-acido-ialuronico/det-01.webp",
         "detail_2": "immagini/antieta/siero-viso-acido-ialuronico/det-02.webp"
       },
@@ -519,6 +529,8 @@
       ],
       "images": {
         "hero": "immagini/antieta/siero-viso-collagene-vegetale/hero.webp",
+        "card": "immagini/antieta/siero-viso-collagene-vegetale/card.webp",
+        "texture": "immagini/antieta/siero-viso-collagene-vegetale/texture.webp",
         "detail_1": "immagini/antieta/siero-viso-collagene-vegetale/det-01.webp",
         "detail_2": "immagini/antieta/siero-viso-collagene-vegetale/det-02.webp"
       },
@@ -557,6 +569,8 @@
       ],
       "images": {
         "hero": "immagini/antieta/trattamento-viso/hero.webp",
+        "card": "immagini/antieta/trattamento-viso/card.webp",
+        "texture": "immagini/antieta/trattamento-viso/texture.webp",
         "detail_1": "immagini/antieta/trattamento-viso/det-01.webp",
         "detail_2": "immagini/antieta/trattamento-viso/det-02.webp"
       },
@@ -595,6 +609,8 @@
       ],
       "images": {
         "hero": "immagini/cocco/crema-corpo-cocco/hero.webp",
+        "card": "immagini/cocco/crema-corpo-cocco/card.webp",
+        "texture": "immagini/cocco/crema-corpo-cocco/texture.webp",
         "detail_1": "immagini/cocco/crema-corpo-cocco/det-01.webp",
         "detail_2": "immagini/cocco/crema-corpo-cocco/det-02.webp"
       },
@@ -636,6 +652,8 @@
       ],
       "images": {
         "hero": "immagini/cocco/maschera-capelli-olio-di-cocco-e-monoi/hero.webp",
+        "card": "immagini/cocco/maschera-capelli-olio-di-cocco-e-monoi/card.webp",
+        "texture": "immagini/cocco/maschera-capelli-olio-di-cocco-e-monoi/texture.webp",
         "detail_1": "immagini/cocco/maschera-capelli-olio-di-cocco-e-monoi/det-01.webp",
         "detail_2": "immagini/cocco/maschera-capelli-olio-di-cocco-e-monoi/det-02.webp"
       },
@@ -678,6 +696,8 @@
       ],
       "images": {
         "hero": "immagini/cocco/mousse-doccia-cocco/hero.webp",
+        "card": "immagini/cocco/mousse-doccia-cocco/card.webp",
+        "texture": "immagini/cocco/mousse-doccia-cocco/texture.webp",
         "detail_1": "immagini/cocco/mousse-doccia-cocco/det-01.webp",
         "detail_2": "immagini/cocco/mousse-doccia-cocco/det-02.webp"
       },
@@ -720,6 +740,8 @@
       ],
       "images": {
         "hero": "immagini/cocco/olio-corpo-e-capelli-cocco-e-monoi/hero.webp",
+        "card": "immagini/cocco/olio-corpo-e-capelli-cocco-e-monoi/card.webp",
+        "texture": "immagini/cocco/olio-corpo-e-capelli-cocco-e-monoi/texture.webp",
         "detail_1": "immagini/cocco/olio-corpo-e-capelli-cocco-e-monoi/det-01.webp",
         "detail_2": "immagini/cocco/olio-corpo-e-capelli-cocco-e-monoi/det-02.webp"
       },
@@ -756,6 +778,8 @@
       ],
       "images": {
         "hero": "immagini/cocco/olio-secco-illuminante/hero.webp",
+        "card": "immagini/cocco/olio-secco-illuminante/card.webp",
+        "texture": "immagini/cocco/olio-secco-illuminante/texture.webp",
         "detail_1": "immagini/cocco/olio-secco-illuminante/det-01.webp",
         "detail_2": "immagini/cocco/olio-secco-illuminante/det-02.webp"
       },
@@ -799,6 +823,8 @@
       ],
       "images": {
         "hero": "immagini/cocco/scrub-corpo-cocco-e-monoi/hero.webp",
+        "card": "immagini/cocco/scrub-corpo-cocco-e-monoi/card.webp",
+        "texture": "immagini/cocco/scrub-corpo-cocco-e-monoi/texture.webp",
         "detail_1": "immagini/cocco/scrub-corpo-cocco-e-monoi/det-01.webp",
         "detail_2": "immagini/cocco/scrub-corpo-cocco-e-monoi/det-02.webp"
       },
@@ -841,6 +867,8 @@
       ],
       "images": {
         "hero": "immagini/cocco/shampoo-cocco/hero.webp",
+        "card": "immagini/cocco/shampoo-cocco/card.webp",
+        "texture": "immagini/cocco/shampoo-cocco/texture.webp",
         "detail_1": "immagini/cocco/shampoo-cocco/det-01.webp",
         "detail_2": "immagini/cocco/shampoo-cocco/det-02.webp"
       },
@@ -882,6 +910,8 @@
       ],
       "images": {
         "hero": "immagini/cocco/spray-cocco-e-aloe-vera/hero.webp",
+        "card": "immagini/cocco/spray-cocco-e-aloe-vera/card.webp",
+        "texture": "immagini/cocco/spray-cocco-e-aloe-vera/texture.webp",
         "detail_1": "immagini/cocco/spray-cocco-e-aloe-vera/det-01.webp",
         "detail_2": "immagini/cocco/spray-cocco-e-aloe-vera/det-02.webp"
       },
@@ -941,7 +971,7 @@
     {
       "id": "everby-contorno-occhi-dont-call-me-panda",
       "sku": "7745",
-      "format": "15 ml",
+      "format": "12 ml",
       "line": "everby",
       "brand": "everby",
       "name_it": "CONTORNO OCCHI DON’T CALL ME PANDA",
@@ -1380,6 +1410,8 @@
       ],
       "images": {
         "hero": "immagini/estratti/bagno-doccia-tè-verde/hero.webp",
+        "card": "immagini/estratti/bagno-doccia-tè-verde/card.webp",
+        "texture": "immagini/estratti/bagno-doccia-tè-verde/texture.webp",
         "detail_1": "immagini/estratti/bagno-doccia-tè-verde/det-01.webp",
         "detail_2": "immagini/estratti/bagno-doccia-tè-verde/det-02.webp"
       },
@@ -1422,6 +1454,8 @@
       ],
       "images": {
         "hero": "immagini/estratti/burro-di-karité-vitamina-e/hero.webp",
+        "card": "immagini/estratti/burro-di-karité-vitamina-e/card.webp",
+        "texture": "immagini/estratti/burro-di-karité-vitamina-e/texture.webp",
         "detail_1": "immagini/estratti/burro-di-karité-vitamina-e/det-01.webp",
         "detail_2": "immagini/estratti/burro-di-karité-vitamina-e/det-02.webp"
       },
@@ -1431,48 +1465,6 @@
       ],
       "areas": [
         "viso",
-        "corpo"
-      ]
-    },
-    {
-      "id": "estratti-crema-corpo-rosa-essenziale",
-      "sku": "7300",
-      "format": "160 ml",
-      "line": "estratti",
-      "brand": "erboristica",
-      "name_it": "CREMA CORPO ROSA ESSENZIALE",
-      "name_en": "ESSENTIAL ROSE BODY CREAM",
-      "url": "https://www.erboristica.com/estratti-botanici/crema-corpo-rosa-essenziale/",
-      "subtitle_it": "Crema corpo rivitalizzante all’Olio Essenziale di Rosa Damascena.",
-      "subtitle_en": "Revitalising body cream with Damask Rose Essential Oil.",
-      "description_it": "Soffice e setosa, armonizza la pelle con il lusso naturale della rosa. Acqua e Olio di Rosa Damascena, Burro di Karité e Vitamina E nutrono e rivitalizzano.",
-      "description_en": "Soft and silky, it harmonises the skin with the natural luxury of rose. Damask Rose water and oil, Shea Butter and Vitamin E nourish and revitalise.",
-      "usage_it": "Applica la crema corpo tutti i giorni dopo la doccia, e se vuoi un trattamento ancora più completo utilizza l’ OLIO CORPO ARMONIZZANTE",
-      "usage_en": "Apply the body cream every day after the shower, and for an even more complete treatment use the HARMONISING BODY OIL.",
-      "inci": "Aqua [Water], Ethylhexyl palmitate, Cetyl alcohol, Butyrospermum parkii (Shea) butter, Glycerin, Glycine soja (Soybean) oil (*), Polyglyceryl-3 stearate, Prunus amygdalus dulcis (Sweet almond) oil, Sodium stearoyl lactylate, Rosa damascena flower oil, Tocopherol, Rosa damascena flower water, Beta-sitosterol, Squalene, Punica granatum fruit extract (*), Ethylhexyl stearate, Xanthan gum, Sodium gluconate, Parfum [Fragrance], Citronellol, Eugenol, Turpentine, Terpinolene, Terpineol, Trideceth-6, Sodium polyacrylate, Benzoic acid, Dehydroacetic acid, Ethylhexylglycerin, Phenoxyethanol.",
-      "natural_pct": 98,
-      "certifications": [
-        "zero-petrochem",
-        "plant-based",
-        "dermatologico",
-        "energia-solare",
-        "impatto-zero",
-        "test-metalli",
-        "vegan",
-        "made-in-italy",
-        "opimm"
-      ],
-      "images": {
-        "hero": "immagini/estratti/crema-corpo-rosa-essenziale/hero.webp",
-        "detail_1": "immagini/estratti/crema-corpo-rosa-essenziale/det-01.webp",
-        "detail_2": "immagini/estratti/crema-corpo-rosa-essenziale/det-02.webp"
-      },
-      "actives_main": [
-        "Acqua e Olio di Rosa Damascena",
-        "Burro di Karité",
-        "Vitamina E"
-      ],
-      "areas": [
         "corpo"
       ]
     },
@@ -1506,6 +1498,8 @@
       ],
       "images": {
         "hero": "immagini/estratti/crema-mani-e-unghie-allolio-di-cotone/hero.webp",
+        "card": "immagini/estratti/crema-mani-e-unghie-allolio-di-cotone/card.webp",
+        "texture": "immagini/estratti/crema-mani-e-unghie-allolio-di-cotone/texture.webp",
         "detail_1": "immagini/estratti/crema-mani-e-unghie-allolio-di-cotone/det-01.webp",
         "detail_2": "immagini/estratti/crema-mani-e-unghie-allolio-di-cotone/det-02.webp"
       },
@@ -1547,6 +1541,8 @@
       ],
       "images": {
         "hero": "immagini/estratti/doccia-schiuma-camelia-japonica/hero.webp",
+        "card": "immagini/estratti/doccia-schiuma-camelia-japonica/card.webp",
+        "texture": "immagini/estratti/doccia-schiuma-camelia-japonica/texture.webp",
         "detail_1": "immagini/estratti/doccia-schiuma-camelia-japonica/det-01.webp",
         "detail_2": "immagini/estratti/doccia-schiuma-camelia-japonica/det-02.webp"
       },
@@ -1589,6 +1585,8 @@
       ],
       "images": {
         "hero": "immagini/estratti/doccia-schiuma-patchouli-e-neroli/hero.webp",
+        "card": "immagini/estratti/doccia-schiuma-patchouli-e-neroli/card.webp",
+        "texture": "immagini/estratti/doccia-schiuma-patchouli-e-neroli/texture.webp",
         "detail_1": "immagini/estratti/doccia-schiuma-patchouli-e-neroli/det-01.webp",
         "detail_2": "immagini/estratti/doccia-schiuma-patchouli-e-neroli/det-02.webp"
       },
@@ -1629,6 +1627,8 @@
       ],
       "images": {
         "hero": "immagini/estratti/maschera-per-capelli-semi-di-lino-e-karité/hero.webp",
+        "card": "immagini/estratti/maschera-per-capelli-semi-di-lino-e-karité/card.webp",
+        "texture": "immagini/estratti/maschera-per-capelli-semi-di-lino-e-karité/texture.webp",
         "detail_1": "immagini/estratti/maschera-per-capelli-semi-di-lino-e-karité/det-01.webp",
         "detail_2": "immagini/estratti/maschera-per-capelli-semi-di-lino-e-karité/det-02.webp"
       },
@@ -1670,6 +1670,8 @@
       ],
       "images": {
         "hero": "immagini/estratti/mousse-doccia-bergamotto-e-abete-bianco/hero.webp",
+        "card": "immagini/estratti/mousse-doccia-bergamotto-e-abete-bianco/card.webp",
+        "texture": "immagini/estratti/mousse-doccia-bergamotto-e-abete-bianco/texture.webp",
         "detail_1": "immagini/estratti/mousse-doccia-bergamotto-e-abete-bianco/det-01.webp",
         "detail_2": "immagini/estratti/mousse-doccia-bergamotto-e-abete-bianco/det-02.webp"
       },
@@ -1677,47 +1679,6 @@
         "Olio Essenziale di Bergamotto",
         "Olio Essenziale di Abete Bianco",
         "Tensioattivi vegetali dolci"
-      ],
-      "areas": [
-        "corpo"
-      ]
-    },
-    {
-      "id": "estratti-olio-corpo-rosa-essenziale",
-      "sku": "7301",
-      "format": "100 ml",
-      "line": "estratti",
-      "brand": "erboristica",
-      "name_it": "OLIO CORPO ROSA ESSENZIALE",
-      "name_en": "ESSENTIAL ROSE BODY OIL",
-      "url": "https://www.erboristica.com/estratti-botanici/olio-corpo-rosa-essenziale/",
-      "subtitle_it": "Olio corpo concentrato rivitalizzante all’Olio Essenziale di Rosa Damascena.",
-      "subtitle_en": "Concentrated revitalising body oil with Damask Rose Essential Oil.",
-      "description_it": "Aromaterapico e setificante, avvolge la pelle in un velo prezioso. Olio Essenziale di Rosa, Olio di Mandorle Dolci e Vitamina E nutrono e armonizzano.",
-      "description_en": "Aromatherapeutic and silkening, it wraps the skin in a precious veil. Rose Essential Oil, Sweet Almond Oil and Vitamin E nourish and harmonise.",
-      "usage_it": "Applica l’olio corpo dopo la doccia, e se vuoi un trattamento ancora più completo utilizza la CREMA CORPO RIVITALIZZANTE",
-      "usage_en": "Apply the body oil after the shower, and for an even more complete treatment use the REVITALISING BODY CREAM.",
-      "inci": "AQUA [WATER], ETHYLHEXYL PALMITATE, CETYL ALCOHOL, BUTYROSPERMUM PARKII (SHEA) BUTTER, GLYCERIN, GLYCINE SOJA (SOYBEAN) OIL (*), POLYGLYCERYL-3 STEARATE, PRUNUS AMYGDALUS DULCIS (SWEET ALMOND) OIL, SODIUM STEAROYL LACTYLATE, ROSA DAMASCENA FLOWER OIL, TOCOPHEROL, BETA-SITOSTEROL, SQUALENE, ETHYLHEXYL STEARATE, XANTHAN GUM, SODIUM GLUCONATE, PARFUM [FRAGRANCE], CITRONELLOL, EUGENOL, LIMONENE, GERANIOL, TRIDECETH-6, SODIUM POLYACRYLATE, BENZOIC ACID, DEHYDROACETIC ACID, ETHYLHEXYLGLYCERIN, PHENOXYETHANOL.",
-      "natural_pct": 100,
-      "certifications": [
-        "zero-petrochem",
-        "plant-based",
-        "dermatologico",
-        "energia-solare",
-        "impatto-zero",
-        "test-metalli",
-        "vegan",
-        "made-in-italy",
-        "opimm"
-      ],
-      "images": {
-        "hero": "immagini/estratti/olio-corpo-rosa-essenziale/hero.webp",
-        "detail_1": "immagini/estratti/olio-corpo-rosa-essenziale/det-01.webp",
-        "detail_2": "immagini/estratti/olio-corpo-rosa-essenziale/det-02.webp"
-      },
-      "actives_main": [
-        "Olio Essenziale di Rosa",
-        "Vitamina E"
       ],
       "areas": [
         "corpo"
@@ -1753,6 +1714,8 @@
       ],
       "images": {
         "hero": "immagini/estratti/sapone-vegetale-al-burro-di-karité/hero.webp",
+        "card": "immagini/estratti/sapone-vegetale-al-burro-di-karité/card.webp",
+        "texture": "immagini/estratti/sapone-vegetale-al-burro-di-karité/texture.webp",
         "detail_1": "immagini/estratti/sapone-vegetale-al-burro-di-karité/det-01.webp",
         "detail_2": "immagini/estratti/sapone-vegetale-al-burro-di-karité/det-02.webp"
       },
@@ -1794,6 +1757,8 @@
       ],
       "images": {
         "hero": "immagini/estratti/sapone-vegetale-allamido-di-riso/hero.webp",
+        "card": "immagini/estratti/sapone-vegetale-allamido-di-riso/card.webp",
+        "texture": "immagini/estratti/sapone-vegetale-allamido-di-riso/texture.webp",
         "detail_1": "immagini/estratti/sapone-vegetale-allamido-di-riso/det-01.webp",
         "detail_2": "immagini/estratti/sapone-vegetale-allamido-di-riso/det-02.webp"
       },
@@ -1835,6 +1800,8 @@
       ],
       "images": {
         "hero": "immagini/estratti/sapone-vegetale-allolio-di-oliva/hero.webp",
+        "card": "immagini/estratti/sapone-vegetale-allolio-di-oliva/card.webp",
+        "texture": "immagini/estratti/sapone-vegetale-allolio-di-oliva/texture.webp",
         "detail_1": "immagini/estratti/sapone-vegetale-allolio-di-oliva/det-01.webp",
         "detail_2": "immagini/estratti/sapone-vegetale-allolio-di-oliva/det-02.webp"
       },
@@ -1876,6 +1843,8 @@
       ],
       "images": {
         "hero": "immagini/estratti/sapone-vegetale-di-marsiglia/hero.webp",
+        "card": "immagini/estratti/sapone-vegetale-di-marsiglia/card.webp",
+        "texture": "immagini/estratti/sapone-vegetale-di-marsiglia/texture.webp",
         "detail_1": "immagini/estratti/sapone-vegetale-di-marsiglia/det-01.webp",
         "detail_2": "immagini/estratti/sapone-vegetale-di-marsiglia/det-02.webp"
       },
@@ -1915,6 +1884,8 @@
       ],
       "images": {
         "hero": "immagini/estratti/sapone-vegetale-monoi-di-tahiti/hero.webp",
+        "card": "immagini/estratti/sapone-vegetale-monoi-di-tahiti/card.webp",
+        "texture": "immagini/estratti/sapone-vegetale-monoi-di-tahiti/texture.webp",
         "detail_1": "immagini/estratti/sapone-vegetale-monoi-di-tahiti/det-01.webp",
         "detail_2": "immagini/estratti/sapone-vegetale-monoi-di-tahiti/det-02.webp"
       },
@@ -1957,6 +1928,8 @@
       ],
       "images": {
         "hero": "immagini/estratti/shampoo-purificante-betulla-e-menta-piperita/hero.webp",
+        "card": "immagini/estratti/shampoo-purificante-betulla-e-menta-piperita/card.webp",
+        "texture": "immagini/estratti/shampoo-purificante-betulla-e-menta-piperita/texture.webp",
         "detail_1": "immagini/estratti/shampoo-purificante-betulla-e-menta-piperita/det-01.webp",
         "detail_2": "immagini/estratti/shampoo-purificante-betulla-e-menta-piperita/det-02.webp"
       },
@@ -1998,6 +1971,8 @@
       ],
       "images": {
         "hero": "immagini/estratti/shampoo-riparatore-semi-di-lino-e-karité/hero.webp",
+        "card": "immagini/estratti/shampoo-riparatore-semi-di-lino-e-karité/card.webp",
+        "texture": "immagini/estratti/shampoo-riparatore-semi-di-lino-e-karité/texture.webp",
         "detail_1": "immagini/estratti/shampoo-riparatore-semi-di-lino-e-karité/det-01.webp",
         "detail_2": "immagini/estratti/shampoo-riparatore-semi-di-lino-e-karité/det-02.webp"
       },
@@ -2045,7 +2020,11 @@
       ],
       "images": {
         "hero": "immagini/illumia/crema-viso-antimacchie/hero.webp",
+        "card": "immagini/illumia/crema-viso-antimacchie/card.webp",
+        "texture": "immagini/illumia/crema-viso-antimacchie/texture.webp",
+        "texture_en": "immagini/illumia/crema-viso-antimacchie/texture-en.webp",
         "detail_1": "immagini/illumia/crema-viso-antimacchie/det-01.webp",
+        "detail_1_en": "immagini/illumia/crema-viso-antimacchie/det-01-en.webp",
         "detail_2": "immagini/illumia/crema-viso-antimacchie/det-02.webp"
       }
     },
@@ -2233,6 +2212,8 @@
       ],
       "images": {
         "hero": "immagini/doppia-detersione/kit-doppia-detersione-viso-occhi-labbra/hero.webp",
+        "card": "immagini/doppia-detersione/kit-doppia-detersione-viso-occhi-labbra/card.webp",
+        "texture": "immagini/doppia-detersione/kit-doppia-detersione-viso-occhi-labbra/texture.webp",
         "detail_1": "immagini/doppia-detersione/kit-doppia-detersione-viso-occhi-labbra/det-01.webp",
         "detail_2": "immagini/doppia-detersione/kit-doppia-detersione-viso-occhi-labbra/det-02.webp"
       },
@@ -2272,6 +2253,8 @@
       ],
       "images": {
         "hero": "immagini/mineral-infusions/siero-corpo-sensoriale-bifase-elasticizzante/hero.webp",
+        "card": "immagini/mineral-infusions/siero-corpo-sensoriale-bifase-elasticizzante/card.webp",
+        "texture": "immagini/mineral-infusions/siero-corpo-sensoriale-bifase-elasticizzante/texture.webp",
         "detail_1": "immagini/mineral-infusions/siero-corpo-sensoriale-bifase-elasticizzante/det-01.webp",
         "detail_2": "immagini/mineral-infusions/siero-corpo-sensoriale-bifase-elasticizzante/det-02.webp"
       },
@@ -2310,6 +2293,8 @@
       ],
       "images": {
         "hero": "immagini/mineral-infusions/siero-corpo-sensoriale-bifase-rigenerante/hero.webp",
+        "card": "immagini/mineral-infusions/siero-corpo-sensoriale-bifase-rigenerante/card.webp",
+        "texture": "immagini/mineral-infusions/siero-corpo-sensoriale-bifase-rigenerante/texture.webp",
         "detail_1": "immagini/mineral-infusions/siero-corpo-sensoriale-bifase-rigenerante/det-01.webp",
         "detail_2": "immagini/mineral-infusions/siero-corpo-sensoriale-bifase-rigenerante/det-02.webp"
       },
@@ -2349,6 +2334,8 @@
       ],
       "images": {
         "hero": "immagini/nutra/crema-corpo-oro-di-baobab/hero.webp",
+        "card": "immagini/nutra/crema-corpo-oro-di-baobab/card.webp",
+        "texture": "immagini/nutra/crema-corpo-oro-di-baobab/texture.webp",
         "detail_1": "immagini/nutra/crema-corpo-oro-di-baobab/det-01.webp",
         "detail_2": "immagini/nutra/crema-corpo-oro-di-baobab/det-02.webp"
       },
@@ -2389,6 +2376,8 @@
       ],
       "images": {
         "hero": "immagini/nutra/crema-viso-oro-di-baobab/hero.webp",
+        "card": "immagini/nutra/crema-viso-oro-di-baobab/card.webp",
+        "texture": "immagini/nutra/crema-viso-oro-di-baobab/texture.webp",
         "detail_1": "immagini/nutra/crema-viso-oro-di-baobab/det-01.webp",
         "detail_2": "immagini/nutra/crema-viso-oro-di-baobab/det-02.webp"
       },
@@ -2428,6 +2417,8 @@
       ],
       "images": {
         "hero": "immagini/nutra/olio-corpo-nutra-repair/hero.webp",
+        "card": "immagini/nutra/olio-corpo-nutra-repair/card.webp",
+        "texture": "immagini/nutra/olio-corpo-nutra-repair/texture.webp",
         "detail_1": "immagini/nutra/olio-corpo-nutra-repair/det-01.webp",
         "detail_2": "immagini/nutra/olio-corpo-nutra-repair/det-02.webp"
       },
@@ -2467,6 +2458,8 @@
       ],
       "images": {
         "hero": "immagini/nutra/olio-viso-nutra-repair/hero.webp",
+        "card": "immagini/nutra/olio-viso-nutra-repair/card.webp",
+        "texture": "immagini/nutra/olio-viso-nutra-repair/texture.webp",
         "detail_1": "immagini/nutra/olio-viso-nutra-repair/det-01.webp",
         "detail_2": "immagini/nutra/olio-viso-nutra-repair/det-02.webp"
       },
@@ -2506,6 +2499,8 @@
       ],
       "images": {
         "hero": "immagini/argan/crema-corpo-idratante/hero.webp",
+        "card": "immagini/argan/crema-corpo-idratante/card.webp",
+        "texture": "immagini/argan/crema-corpo-idratante/texture.webp",
         "detail_1": "immagini/argan/crema-corpo-idratante/det-01.webp",
         "detail_2": "immagini/argan/crema-corpo-idratante/det-02.webp"
       },
@@ -2548,6 +2543,8 @@
       ],
       "images": {
         "hero": "immagini/argan/esfoliante-viso/hero.webp",
+        "card": "immagini/argan/esfoliante-viso/card.webp",
+        "texture": "immagini/argan/esfoliante-viso/texture.webp",
         "detail_1": "immagini/argan/esfoliante-viso/det-01.webp",
         "detail_2": "immagini/argan/esfoliante-viso/det-02.webp"
       },
@@ -2589,6 +2586,8 @@
       ],
       "images": {
         "hero": "immagini/argan/mousse-doccia/hero.webp",
+        "card": "immagini/argan/mousse-doccia/card.webp",
+        "texture": "immagini/argan/mousse-doccia/texture.webp",
         "detail_1": "immagini/argan/mousse-doccia/det-01.webp",
         "detail_2": "immagini/argan/mousse-doccia/det-02.webp"
       },
@@ -2630,6 +2629,8 @@
       ],
       "images": {
         "hero": "immagini/argan/olio-corpo-argan/hero.webp",
+        "card": "immagini/argan/olio-corpo-argan/card.webp",
+        "texture": "immagini/argan/olio-corpo-argan/texture.webp",
         "detail_1": "immagini/argan/olio-corpo-argan/det-01.webp",
         "detail_2": "immagini/argan/olio-corpo-argan/det-02.webp"
       },
@@ -2671,6 +2672,8 @@
       ],
       "images": {
         "hero": "immagini/argan/sapone-vegetale-allolio-di-argan/hero.webp",
+        "card": "immagini/argan/sapone-vegetale-allolio-di-argan/card.webp",
+        "texture": "immagini/argan/sapone-vegetale-allolio-di-argan/texture.webp",
         "detail_1": "immagini/argan/sapone-vegetale-allolio-di-argan/det-01.webp",
         "detail_2": "immagini/argan/sapone-vegetale-allolio-di-argan/det-02.webp"
       },
@@ -2713,6 +2716,8 @@
       ],
       "images": {
         "hero": "immagini/argan/trattamento-intensivo-riparatore-viso/hero.webp",
+        "card": "immagini/argan/trattamento-intensivo-riparatore-viso/card.webp",
+        "texture": "immagini/argan/trattamento-intensivo-riparatore-viso/texture.webp",
         "detail_1": "immagini/argan/trattamento-intensivo-riparatore-viso/det-01.webp",
         "detail_2": "immagini/argan/trattamento-intensivo-riparatore-viso/det-02.webp"
       },
@@ -2754,6 +2759,8 @@
       ],
       "images": {
         "hero": "immagini/mandorle/crema-fluida-corpo-mandorle-dolci/hero.webp",
+        "card": "immagini/mandorle/crema-fluida-corpo-mandorle-dolci/card.webp",
+        "texture": "immagini/mandorle/crema-fluida-corpo-mandorle-dolci/texture.webp",
         "detail_1": "immagini/mandorle/crema-fluida-corpo-mandorle-dolci/det-01.webp",
         "detail_2": "immagini/mandorle/crema-fluida-corpo-mandorle-dolci/det-02.webp"
       },
@@ -2796,6 +2803,8 @@
       ],
       "images": {
         "hero": "immagini/mandorle/crema-mani-e-unghie-mandorle-dolci/hero.webp",
+        "card": "immagini/mandorle/crema-mani-e-unghie-mandorle-dolci/card.webp",
+        "texture": "immagini/mandorle/crema-mani-e-unghie-mandorle-dolci/texture.webp",
         "detail_1": "immagini/mandorle/crema-mani-e-unghie-mandorle-dolci/det-01.webp",
         "detail_2": "immagini/mandorle/crema-mani-e-unghie-mandorle-dolci/det-02.webp"
       },
@@ -2837,6 +2846,8 @@
       ],
       "images": {
         "hero": "immagini/mandorle/crema-viso-prime-rughe/hero.webp",
+        "card": "immagini/mandorle/crema-viso-prime-rughe/card.webp",
+        "texture": "immagini/mandorle/crema-viso-prime-rughe/texture.webp",
         "detail_1": "immagini/mandorle/crema-viso-prime-rughe/det-01.webp",
         "detail_2": "immagini/mandorle/crema-viso-prime-rughe/det-02.webp"
       },
@@ -2879,6 +2890,8 @@
       ],
       "images": {
         "hero": "immagini/mandorle/mousse-doccia-mandorle-dolci/hero.webp",
+        "card": "immagini/mandorle/mousse-doccia-mandorle-dolci/card.webp",
+        "texture": "immagini/mandorle/mousse-doccia-mandorle-dolci/texture.webp",
         "detail_1": "immagini/mandorle/mousse-doccia-mandorle-dolci/det-01.webp",
         "detail_2": "immagini/mandorle/mousse-doccia-mandorle-dolci/det-02.webp"
       },
@@ -2921,6 +2934,8 @@
       ],
       "images": {
         "hero": "immagini/mandorle/olio-mandorle-dolci-100-naturale/hero.webp",
+        "card": "immagini/mandorle/olio-mandorle-dolci-100-naturale/card.webp",
+        "texture": "immagini/mandorle/olio-mandorle-dolci-100-naturale/texture.webp",
         "detail_1": "immagini/mandorle/olio-mandorle-dolci-100-naturale/det-01.webp",
         "detail_2": "immagini/mandorle/olio-mandorle-dolci-100-naturale/det-02.webp"
       },
@@ -2962,6 +2977,8 @@
       ],
       "images": {
         "hero": "immagini/mandorle/sapone-vegetale-allolio-di-mandorle/hero.webp",
+        "card": "immagini/mandorle/sapone-vegetale-allolio-di-mandorle/card.webp",
+        "texture": "immagini/mandorle/sapone-vegetale-allolio-di-mandorle/texture.webp",
         "detail_1": "immagini/mandorle/sapone-vegetale-allolio-di-mandorle/det-01.webp",
         "detail_2": "immagini/mandorle/sapone-vegetale-allolio-di-mandorle/det-02.webp"
       },
@@ -3003,6 +3020,8 @@
       ],
       "images": {
         "hero": "immagini/pearls/siero-viso-coenzima-q10-e-argineline-amplified/hero.webp",
+        "card": "immagini/pearls/siero-viso-coenzima-q10-e-argineline-amplified/card.webp",
+        "texture": "immagini/pearls/siero-viso-coenzima-q10-e-argineline-amplified/texture.webp",
         "detail_1": "immagini/pearls/siero-viso-coenzima-q10-e-argineline-amplified/det-01.webp",
         "detail_2": "immagini/pearls/siero-viso-coenzima-q10-e-argineline-amplified/det-02.webp"
       },
@@ -3041,6 +3060,8 @@
       ],
       "images": {
         "hero": "immagini/pearls/siero-viso-niacinamide-e-retinolo/hero.webp",
+        "card": "immagini/pearls/siero-viso-niacinamide-e-retinolo/card.webp",
+        "texture": "immagini/pearls/siero-viso-niacinamide-e-retinolo/texture.webp",
         "detail_1": "immagini/pearls/siero-viso-niacinamide-e-retinolo/det-01.webp",
         "detail_2": "immagini/pearls/siero-viso-niacinamide-e-retinolo/det-02.webp"
       },
@@ -3079,6 +3100,8 @@
       ],
       "images": {
         "hero": "immagini/pearls/siero-viso-vitamina-c-stabilizzata-e-luminescine/hero.webp",
+        "card": "immagini/pearls/siero-viso-vitamina-c-stabilizzata-e-luminescine/card.webp",
+        "texture": "immagini/pearls/siero-viso-vitamina-c-stabilizzata-e-luminescine/texture.webp",
         "detail_1": "immagini/pearls/siero-viso-vitamina-c-stabilizzata-e-luminescine/det-01.webp",
         "detail_2": "immagini/pearls/siero-viso-vitamina-c-stabilizzata-e-luminescine/det-02.webp"
       },
@@ -3117,6 +3140,8 @@
       ],
       "images": {
         "hero": "immagini/purysens/crema-viso-purificante/hero.webp",
+        "card": "immagini/purysens/crema-viso-purificante/card.webp",
+        "texture": "immagini/purysens/crema-viso-purificante/texture.webp",
         "detail_1": "immagini/purysens/crema-viso-purificante/det-01.webp",
         "detail_2": "immagini/purysens/crema-viso-purificante/det-02.webp"
       },
@@ -3157,6 +3182,8 @@
       ],
       "images": {
         "hero": "immagini/purysens/emulsione-detergente-viso/hero.webp",
+        "card": "immagini/purysens/emulsione-detergente-viso/card.webp",
+        "texture": "immagini/purysens/emulsione-detergente-viso/texture.webp",
         "detail_1": "immagini/purysens/emulsione-detergente-viso/det-01.webp",
         "detail_2": "immagini/purysens/emulsione-detergente-viso/det-02.webp"
       },
@@ -3194,6 +3221,8 @@
       ],
       "images": {
         "hero": "immagini/purysens/maschera-viso-allargilla-rosa-purysens/hero.webp",
+        "card": "immagini/purysens/maschera-viso-allargilla-rosa-purysens/card.webp",
+        "texture": "immagini/purysens/maschera-viso-allargilla-rosa-purysens/texture.webp",
         "detail_1": "immagini/purysens/maschera-viso-allargilla-rosa-purysens/det-01.webp",
         "detail_2": "immagini/purysens/maschera-viso-allargilla-rosa-purysens/det-02.webp"
       },
@@ -3233,6 +3262,8 @@
       ],
       "images": {
         "hero": "immagini/uomo/balsamo-dopobarba-uomo/hero.webp",
+        "card": "immagini/uomo/balsamo-dopobarba-uomo/card.webp",
+        "texture": "immagini/uomo/balsamo-dopobarba-uomo/texture.webp",
         "detail_1": "immagini/uomo/balsamo-dopobarba-uomo/det-01.webp",
         "detail_2": "immagini/uomo/balsamo-dopobarba-uomo/det-02.webp"
       },
@@ -3272,6 +3303,8 @@
       ],
       "images": {
         "hero": "immagini/uomo/balsamo-dopobarba-uomo-active/hero.webp",
+        "card": "immagini/uomo/balsamo-dopobarba-uomo-active/card.webp",
+        "texture": "immagini/uomo/balsamo-dopobarba-uomo-active/texture.webp",
         "detail_1": "immagini/uomo/balsamo-dopobarba-uomo-active/det-01.webp",
         "detail_2": "immagini/uomo/balsamo-dopobarba-uomo-active/det-02.webp"
       },
@@ -3303,6 +3336,8 @@
       ],
       "images": {
         "hero": "immagini/uomo/contorno-occhi-uomo-anti-età/hero.webp",
+        "card": "immagini/uomo/contorno-occhi-uomo-anti-età/card.webp",
+        "texture": "immagini/uomo/contorno-occhi-uomo-anti-età/texture.webp",
         "detail_1": "immagini/uomo/contorno-occhi-uomo-anti-età/det-01.webp",
         "detail_2": "immagini/uomo/contorno-occhi-uomo-anti-età/det-02.webp"
       },
@@ -3342,6 +3377,8 @@
       ],
       "images": {
         "hero": "immagini/uomo/crema-viso-idratante-antirughe-uomo/hero.webp",
+        "card": "immagini/uomo/crema-viso-idratante-antirughe-uomo/card.webp",
+        "texture": "immagini/uomo/crema-viso-idratante-antirughe-uomo/texture.webp",
         "detail_1": "immagini/uomo/crema-viso-idratante-antirughe-uomo/det-01.webp",
         "detail_2": "immagini/uomo/crema-viso-idratante-antirughe-uomo/det-02.webp"
       },
@@ -3381,6 +3418,8 @@
       ],
       "images": {
         "hero": "immagini/uomo/crema-viso-uomo-active/hero.webp",
+        "card": "immagini/uomo/crema-viso-uomo-active/card.webp",
+        "texture": "immagini/uomo/crema-viso-uomo-active/texture.webp",
         "detail_1": "immagini/uomo/crema-viso-uomo-active/det-01.webp",
         "detail_2": "immagini/uomo/crema-viso-uomo-active/det-02.webp"
       },
@@ -3419,6 +3458,8 @@
       ],
       "images": {
         "hero": "immagini/uomo/deodorante-spray-uomo/hero.webp",
+        "card": "immagini/uomo/deodorante-spray-uomo/card.webp",
+        "texture": "immagini/uomo/deodorante-spray-uomo/texture.webp",
         "detail_1": "immagini/uomo/deodorante-spray-uomo/det-01.webp",
         "detail_2": "immagini/uomo/deodorante-spray-uomo/det-02.webp"
       },
@@ -3457,6 +3498,8 @@
       ],
       "images": {
         "hero": "immagini/uomo/eau-de-toilette-uomo/hero.webp",
+        "card": "immagini/uomo/eau-de-toilette-uomo/card.webp",
+        "texture": "immagini/uomo/eau-de-toilette-uomo/texture.webp",
         "detail_1": "immagini/uomo/eau-de-toilette-uomo/det-01.webp",
         "detail_2": "immagini/uomo/eau-de-toilette-uomo/det-02.webp"
       },
@@ -3491,6 +3534,8 @@
       ],
       "images": {
         "hero": "immagini/uomo/fluido-idratante-viso-e-barba-uomo/hero.webp",
+        "card": "immagini/uomo/fluido-idratante-viso-e-barba-uomo/card.webp",
+        "texture": "immagini/uomo/fluido-idratante-viso-e-barba-uomo/texture.webp",
         "detail_1": "immagini/uomo/fluido-idratante-viso-e-barba-uomo/det-01.webp",
         "detail_2": "immagini/uomo/fluido-idratante-viso-e-barba-uomo/det-02.webp"
       },
@@ -3530,6 +3575,8 @@
       ],
       "images": {
         "hero": "immagini/uomo/olio-da-barba-uomo/hero.webp",
+        "card": "immagini/uomo/olio-da-barba-uomo/card.webp",
+        "texture": "immagini/uomo/olio-da-barba-uomo/texture.webp",
         "detail_1": "immagini/uomo/olio-da-barba-uomo/det-01.webp",
         "detail_2": "immagini/uomo/olio-da-barba-uomo/det-02.webp"
       },
@@ -3568,6 +3615,8 @@
       ],
       "images": {
         "hero": "immagini/uomo/sapone-vegetale-uomo/hero.webp",
+        "card": "immagini/uomo/sapone-vegetale-uomo/card.webp",
+        "texture": "immagini/uomo/sapone-vegetale-uomo/texture.webp",
         "detail_1": "immagini/uomo/sapone-vegetale-uomo/det-01.webp",
         "detail_2": "immagini/uomo/sapone-vegetale-uomo/det-02.webp"
       },
@@ -3607,6 +3656,8 @@
       ],
       "images": {
         "hero": "immagini/uomo/shampoo-doccia-uomo/hero.webp",
+        "card": "immagini/uomo/shampoo-doccia-uomo/card.webp",
+        "texture": "immagini/uomo/shampoo-doccia-uomo/texture.webp",
         "detail_1": "immagini/uomo/shampoo-doccia-uomo/det-01.webp",
         "detail_2": "immagini/uomo/shampoo-doccia-uomo/det-02.webp"
       },
@@ -3646,6 +3697,8 @@
       ],
       "images": {
         "hero": "immagini/uomo/shampoo-doccia-uomo-active/hero.webp",
+        "card": "immagini/uomo/shampoo-doccia-uomo-active/card.webp",
+        "texture": "immagini/uomo/shampoo-doccia-uomo-active/texture.webp",
         "detail_1": "immagini/uomo/shampoo-doccia-uomo-active/det-01.webp",
         "detail_2": "immagini/uomo/shampoo-doccia-uomo-active/det-02.webp"
       },
@@ -3683,6 +3736,8 @@
       ],
       "images": {
         "hero": "immagini/uomo/siero-viso-uomo/hero.webp",
+        "card": "immagini/uomo/siero-viso-uomo/card.webp",
+        "texture": "immagini/uomo/siero-viso-uomo/texture.webp",
         "detail_1": "immagini/uomo/siero-viso-uomo/det-01.webp",
         "detail_2": "immagini/uomo/siero-viso-uomo/det-02.webp"
       },

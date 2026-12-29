@@ -970,19 +970,19 @@
   /* ---- Product mock visual ---- */
   window.productMock = function (palette, name = '', shape = 'bottle') {
     const colors = {
-      argan: ['#c9a96e','#9a7f4a','#f0e6d2'],
-      cocco: ['#ffffff','#e8dcc0','#d4b896'],
-      mandorle: ['#e8d4b8','#b89572','#f2e6d0'],
-      purysens: ['#a8b8a0','#5a6b4e','#e4ebdf'],
-      antieta: ['#b89572','#8a5a3a','#ead8c8'],
-      illumia: ['#e8cfa0','#c9a96e','#f7ead0'],
-      nutra: ['#9a7a5a','#6a4a2a','#e8d9c2'],
-      estratti: ['#7a8a6a','#3a4a2a','#dfe5d3'],
-      uomo: ['#3a4a3a','#1a2a1a','#d8dcd0'],
-      innovation: ['#2a2a2a','#1a1a1a','#e5e0d6'],
-      everby: ['#e8a8b8','#c878a0','#f5e0e6'],
-      kaley: ['#8a5a3a','#5a3a1a','#ead8c8'],
-      sphea: ['#1a1a1a','#3a3a3a','#c9a96e'],
+      argan: ['#e0c47a','#a8842c','#f2e2ab'],
+      cocco: ['#cfe6ee','#3a8aa0','#ffffff'],
+      mandorle: ['#f0d8cd','#b87860','#f8ece6'],
+      purysens: ['#cdddee','#5a7a9a','#e8f0f8'],
+      antieta: ['#9bd4c3','#2e9e82','#e9f5f0'],
+      illumia: ['#f0d27a','#b8902c','#f0e1a4'],
+      nutra: ['#d9b48a','#a8703c','#ecd6bf'],
+      estratti: ['#e0d8c8','#6f6656','#f3eee4'],
+      uomo: ['#8a9cc0','#34456a','#d4dce6'],
+      innovation: ['#b79ae0','#8a5ac0','#ddd0ee'],
+      everby: ['#74d0c4','#2e8a82','#eef9f5'],
+      kaley: ['#e58aa8','#a8385e','#f4e6ec'],
+      sphea: ['#4a6aa0','#1d3157','#eef1f7'],
     };
     const [c1, c2, c3] = colors[palette] || colors.argan;
     const shapes = {

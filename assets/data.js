@@ -49,13 +49,13 @@ window.BRANDS = [
   { id: 'erboristica', name: "l'Erboristica", tag: 'Natural Cosmetics', palette: ['#3e4a3a','#b8a58e','#f3eee4'], year: 1969,
     it: { tagline: 'Cosmetica naturale per viso, capelli e corpo', desc: 'Linea cosmetica naturale ecosostenibile. 0% derivati petrolchimici, siliconi, coloranti. 100% attivi di origine naturale. Un\'ampia gamma che si rinnova ogni anno con nuove proposte sviluppate nel laboratorio di Ricerca e Sviluppo.' },
     en: { tagline: 'Natural cosmetics for face, hair and body', desc: 'Sustainable natural cosmetics line. 0% petrochemicals, silicones, dyes. 100% active ingredients of natural origin. A wide range renewed each year with new proposals developed in the R&D laboratory.' } },
-  { id: 'everby', name: 'Everby', tag: 'Gen Z Skincare', palette: ['#e8a8b8','#f5e0e6','#1a1a1a'], year: 2024,
+  { id: 'everby', name: 'Everby', tag: 'Gen Z Skincare', palette: ['#5fb6ab','#eef6f4','#1a1a1a'], year: 2024,
     it: { tagline: 'Skincare ispirata alle tendenze coreane, per la Gen Z', desc: 'Linea skincare innovativa e all\'avanguardia, pensata per la Gen Z. Unisce la skincare koreana alla qualità italiana di Athena\'s, rispettando pelle e principi di naturalità.' },
     en: { tagline: 'K-beauty inspired skincare for Gen Z', desc: 'Innovative and cutting-edge skincare line designed for Gen Z. Combines Korean skincare with the Italian quality of Athena\'s, respecting skin and natural principles.' } },
-  { id: 'kaley', name: 'Kaley', tag: 'Fragrance Collection', palette: ['#8a5a3a','#ead8c8','#1a1a1a'], year: 2022,
+  { id: 'kaley', name: 'Kaley', tag: 'Fragrance Collection', palette: ['#a8385e','#f4e6ec','#1a1a1a'], year: 2022,
     it: { tagline: 'Profumi roll-on concentrati, senza alcol', desc: 'Collezione raffinata e sofisticata di profumi concentrati roll-on in olio. Fragranze che durano tutto il giorno, delicate sulla pelle, per un\'esperienza sensoriale unica.' },
     en: { tagline: 'Concentrated roll-on perfumes, alcohol-free', desc: 'A refined and sophisticated collection of concentrated roll-on oil perfumes. All-day fragrances, gentle on the skin, for a unique sensory experience.' } },
-  { id: 'sphea', name: 'Sphea', tag: 'Premium Serums', palette: ['#1a1a1a','#e8e4dc','#c9a96e'], year: 2025,
+  { id: 'sphea', name: 'Sphea', tag: 'Premium Serums', palette: ['#4a6aa0','#eef1f7','#1d3157'], year: 2025,
     it: { tagline: 'Alta gamma. Attivi incapsulati in perle biopolimeriche', desc: 'Marchio di alta gamma con trattamenti multi-funzione. Texture setose e attivi incapsulati in preziose perle realizzate con biopolimeri marini: rilascio mirato e massima efficacia.' },
     en: { tagline: 'Premium. Active ingredients in biopolymer pearls', desc: 'High-end brand with multi-function treatments. Silky textures and active ingredients encapsulated in precious pearls made from marine biopolymers: targeted release and maximum efficacy.' } },
 ];
@@ -84,8 +84,8 @@ window.LINES = [
     it: { tagline: 'Rigenerante, Nutriente', benefits: 'Trattamento intensivo di nutrimento, riparazione e rigenerazione per pelle molto secca e disidratata.', skin: 'Pelle molto secca, disidratata, stressata.', hero: 'L\'oro del Baobab. Olio biologico equosolidale, fonte naturale di Vitamine B, C, Calcio, Ferro, Zinco, Manganese, aminoacidi rigeneranti. Cellule Staminali di Leontopodium alpinum (Stella Alpina) per stimolare il dinamismo cellulare.' },
     en: { tagline: 'Regenerating, Nourishing', benefits: 'Intensive nourishment, repair and regeneration treatment for very dry and dehydrated skin.', skin: 'Very dry, dehydrated, stressed skin.', hero: 'The gold of Baobab. Fair-trade organic oil, a natural source of B, C Vitamins, Calcium, Iron, Zinc, Manganese, regenerating amino acids. Stem Cells of Leontopodium alpinum (Edelweiss) to boost cellular dynamism.' } },
   { id: 'estratti', brand: 'erboristica', name: 'Estratti Botanici', shortName: 'Estratti Botanici', palette: 'estratti',
-    it: { tagline: 'Rituali quotidiani', benefits: 'Prodotti naturali ed ecosostenibili per viso, corpo e capelli. La linea più ampia del brand: detergenza, nutrimento, profumo.', skin: 'Tutti i tipi di pelle.', hero: 'Un giardino di rituali. Rosa essenziale, Camelia Japonica, Patchouli e Neroli, Tè Verde, Bergamotto e Abete Bianco, Burro di Karité, Semi di Lino, Miele e Camomilla: una collezione botanica per ogni momento del giorno.' },
-    en: { tagline: 'Daily rituals', benefits: 'Natural and sustainable products for face, body and hair. The brand\'s widest line: cleansing, nourishment, fragrance.', skin: 'All skin types.', hero: 'A garden of rituals. Essential Rose, Camellia Japonica, Patchouli and Neroli, Green Tea, Bergamot and White Fir, Shea Butter, Flax Seeds, Honey and Chamomile: a botanical collection for every moment of the day.' } },
+    it: { tagline: 'Rituali quotidiani', benefits: 'Prodotti naturali ed ecosostenibili per viso, corpo e capelli. La linea più ampia del brand: detergenza, nutrimento, profumo.', skin: 'Tutti i tipi di pelle.', hero: 'Un giardino di rituali. Camelia Japonica, Patchouli e Neroli, Tè Verde, Bergamotto e Abete Bianco, Burro di Karité, Semi di Lino: una collezione botanica per ogni momento del giorno.' },
+    en: { tagline: 'Daily rituals', benefits: 'Natural and sustainable products for face, body and hair. The brand\'s widest line: cleansing, nourishment, fragrance.', skin: 'All skin types.', hero: 'A garden of rituals. Camellia Japonica, Patchouli and Neroli, Green Tea, Bergamot and White Fir, Shea Butter, Flax Seeds: a botanical collection for every moment of the day.' } },
   { id: 'uomo', brand: 'erboristica', name: 'Uomo', shortName: 'Uomo', palette: 'uomo',
     it: { tagline: 'Dedicata alla pelle maschile', benefits: 'Una linea completa di cosmetici naturali pensati per la pelle dell\'uomo, con esigenze specifiche.', skin: 'Pelle maschile.', hero: 'Dalla detersione alla barba, dalla crema viso al dopobarba: una routine completa costruita sulle esigenze della pelle maschile. Caffeina, Ginkgo Biloba, Pepe di Sichuan e Ginseng: attivi ad alto assorbimento per risultati visibili.' },
     en: { tagline: 'Dedicated to male skin', benefits: 'A complete line of natural cosmetics designed for men\'s skin, with specific needs.', skin: 'Men\'s skin.', hero: 'From cleansing to beard care, from face cream to aftershave: a complete routine built on the needs of male skin. Caffeine, Ginkgo Biloba, Sichuan Pepper and Ginseng: high-absorption actives for visible results.' } },
@@ -443,16 +443,6 @@ window.PRODUCTS = [
       detail_1: 'immagini/nutra/crema-corpo-oro-di-baobab/det-01.webp' } },
 
   // ESTRATTI BOTANICI — selection
-  { id: 'est-rosa-crema', line: 'estratti', code: '7300', size: '160 ml', category: 'Corpo — Crema',
-    it: { name: 'Crema Corpo Rosa Essenziale', sub: 'Lussuosa floreale',
-      desc: 'Crema corpo lussuosa con olio essenziale di rosa e burro di karité. Nutre, idrata intensamente.',
-      actives: ['Olio Essenziale di Rosa','Burro di Karité','Vitamina E'],
-      use: 'Dopo la doccia, massaggiare fino ad assorbimento.' },
-    en: { name: 'Rose Essential Body Cream', sub: 'Luxurious floral',
-      desc: 'Luxurious body cream with rose essential oil and shea butter. Deeply nourishes, moisturizes.',
-      actives: ['Rose Essential Oil','Shea Butter','Vitamin E'],
-      use: 'After shower, massage until absorbed.' },
-    inci: 'Aqua [Water], Ethylhexyl palmitate, Cetyl alcohol, Butyrospermum parkii (Shea) butter, Glycerin, Glycine soja (Soybean) oil (*), Polyglyceryl-3 stearate, Prunus amygdalus dulcis (Sweet almond) oil, Sodium stearoyl lactylate, Rosa damascena flower oil, Tocopherol, Rosa damascena flower water, Beta-sitosterol, Squalene, Punica granatum fruit extract (*), Ethylhexyl stearate, Xanthan gum, Sodium gluconate, Parfum [Fragrance], Citronellol, Eugenol, Turpentine, Terpinolene, Terpineol, Trideceth-6, Sodium polyacrylate, Benzoic acid, Dehydroacetic acid, Ethylhexylglycerin, Phenoxyethanol.' },
   { id: 'est-karite', line: 'estratti', code: '7000', size: '100 ml', category: 'Corpo — Burro',
     it: { name: 'Burro di Karité + Vitamina E', sub: 'Ultra-nutriente',
       desc: 'Burro corpo ricco per pelli molto secche, screpolate o dopo l\'esposizione solare.',
@@ -579,6 +569,8 @@ window.PRODUCTS = [
     inci: 'Aqua [Water], Betaine, Glycerin, Ubiquinone, Acetyl hexapeptide-8, Chondrus crispus powder, Gellan gum, Agar, Citric acid, Parfum [Fragrance], Tromethamine, Mica, Hexyl cinnamal, Polyacrylate crosspolymer-6, Butylene glycol, PEG-40 hydrogenated castor oil, 1,2-Hexanediol, Synthetic fluorphlogopite, Tetrasodium glutamate diacetate, Acrylates/C10-30 alkyl acrylate crosspolymer, Sodium benzoate,Tetramethyl acetyloctahydronaphthalenes, Hexyl cinnamal, Ethylhexylglycerin, Phenoxyethanol, CI 77007 [Ultramarines], CI 77891 [Titanium dioxide], CI 77289 [Chromium hydroxide green].',
     images: {
       hero: 'immagini/pearls/siero-viso-coenzima-q10-e-argineline-amplified/hero.webp',
+      card: 'immagini/pearls/siero-viso-coenzima-q10-e-argineline-amplified/card.webp',
+      texture: 'immagini/pearls/siero-viso-coenzima-q10-e-argineline-amplified/texture.webp',
       detail_1: 'immagini/pearls/siero-viso-coenzima-q10-e-argineline-amplified/det-01.webp' } },
   { id: 'inn-pearls-c', line: 'innovation', code: '7711', size: '30 ml', category: 'Viso — Siero Pearls',
     it: { name: 'Siero Pearls — Vitamina C & Luminescine®', sub: 'Incarnato radioso',
@@ -592,6 +584,8 @@ window.PRODUCTS = [
     inci: 'Aqua [Water], Betaine, Glycerin, Ascorbyl tetraisopalmitate, Hydrolyzed verbascum thapsus flower (*), Chondrus crispus powder, Agar, Gellan gum, Citric acid, Parfum [Fragrance], Mica, Tetrasodium glutamate diacetate, Hexyl cinnamal, Polyacrylate crosspolymer-6, Tromethamine, Acrylates/C10-30 alkyl acrylate crosspolymer, PEG-40 hydrogenated castor oil, 1,2-Hexanediol, Butylene glycol, Ethylhexylglycerin, Phenoxyethanol, Tetramethyl acetyloctahydronaphthalenes, Hexyl cinnamal, CI 77491 [Iron oxides], CI 77891 [Titanium dioxide].',
     images: {
       hero: 'immagini/pearls/siero-viso-vitamina-c-stabilizzata-e-luminescine/hero.webp',
+      card: 'immagini/pearls/siero-viso-vitamina-c-stabilizzata-e-luminescine/card.webp',
+      texture: 'immagini/pearls/siero-viso-vitamina-c-stabilizzata-e-luminescine/texture.webp',
       detail_1: 'immagini/pearls/siero-viso-vitamina-c-stabilizzata-e-luminescine/det-01.webp' } },
   { id: 'inn-pearls-niac', line: 'innovation', code: '7712', size: '30 ml', category: 'Viso — Siero Pearls',
     it: { name: 'Siero Pearls — Niacinamide & Retinolo', sub: 'Levigato uniforme',
@@ -605,6 +599,8 @@ window.PRODUCTS = [
     inci: 'Aqua [Water], Niacinamide, Betaine, Glycerin, Chondrus crispus powder, Retinyl palmitate, Helianthus annuus (Sunflower) seed oil, Gellan gum, Agar, Citric acid, Parfum [Fragrance], Hexyl cinnamal, Tetrasodium glutamate diacetate, Synthetic fluorphlogopite, Tromethamine, 1,2-Hexanediol, PEG-40 hydrogenated castor oil, Acrylates/C10-30 alkyl acrylate crosspolymer, Polysorbate 20, Trideceth-9, Butylene glycol, Polyacrylate crosspolymer-6, Tetramethyl acetyloctahydronaphthalenes, Hexyl cinnamal, Ethylhexylglycerin, Phenoxyethanol, CI 77891 [Titanium dioxide], CI 77491 [Iron oxides], CI 77492 [Iron oxides].',
     images: {
       hero: 'immagini/pearls/siero-viso-niacinamide-e-retinolo/hero.webp',
+      card: 'immagini/pearls/siero-viso-niacinamide-e-retinolo/card.webp',
+      texture: 'immagini/pearls/siero-viso-niacinamide-e-retinolo/texture.webp',
       detail_1: 'immagini/pearls/siero-viso-niacinamide-e-retinolo/det-01.webp' } },
   { id: 'inn-min-1', line: 'innovation', code: '7720', size: '150 ml', category: 'Corpo — Siero bifase',
     it: { name: 'Mineral Infusions — Elasticizzante', sub: 'Siero corpo bifase',
@@ -618,6 +614,8 @@ window.PRODUCTS = [
     inci: 'Aqua [Water], Aloe barbadensis leaf juice (*), Helianthus annuus (Sunflower) seed oil, Ethylhexyl palmitate, C15-19 alkane, Glycerin, Hydrogenated ethylhexyl olivate, Parfum [Fragrance], Gentiana lutea root extract, Rosmarinus officinalis (Rosemary) leaf extract, Juniperus communis (Juniper) fruit extract, Spirulina maxima extract, Zinc chloride, Copper sulfate, Ferric chloride, Magnesium chloride, Calcium chloride, Manganese gluconate, Ricinus communis (Castor) seed oil, Helichrysum italicum extract, Phytosterols, Sambucus nigra flower extract, Thymus vulgaris (Thyme) flower/leaf extract, Citric acid, Tetrasodium glutamate diacetate, Tetramethyl acetyloctahydronaphthalenes, Linalyl acetate, Terpineol, Citronellol, Linalool, Geraniol, Alpha-isomethyl ionone, Limonene, Dimethyl phenethyl acetate, Rose ketones, Citral, Amyl salicylate, Hexyl cinnamal, Isoeugenyl acetate, Sodium benzoate, Potassium sorbate, CI 60725 [Violet 2], CI 17200 [Red 33], CI 42090 [Blue 1].',
     images: {
       hero: 'immagini/mineral-infusions/siero-corpo-sensoriale-bifase-elasticizzante/hero.webp',
+      card: 'immagini/mineral-infusions/siero-corpo-sensoriale-bifase-elasticizzante/card.webp',
+      texture: 'immagini/mineral-infusions/siero-corpo-sensoriale-bifase-elasticizzante/texture.webp',
       detail_1: 'immagini/mineral-infusions/siero-corpo-sensoriale-bifase-elasticizzante/det-01.webp' } },
   { id: 'inn-min-2', line: 'innovation', code: '7721', size: '150 ml', category: 'Corpo — Siero bifase',
     it: { name: 'Mineral Infusions — Rigenerante', sub: 'Siero corpo bifase',
@@ -631,6 +629,8 @@ window.PRODUCTS = [
     inci: 'Aqua [Water], Aloe barbadensis leaf juice (*), Helianthus annuus (Sunflower) seed oil, Ethylhexyl palmitate, C15-19 alkane, Glycerin, Hydrogenated ethylhexyl olivate, Parfum [Fragrance], Sambucus nigra flower extract, Thymus vulgaris (Thyme) flower/leaf extract, Helichrysum italicum extract, Spirulina maxima extract, Phytosterols, Copper sulfate, Ferric chloride, Zinc chloride, Magnesium chloride, Calcium chloride, Manganese gluconate, Ricinus communis (Castor) seed oil, Gentiana lutea root extract, Juniperus communis (Juniper) fruit extract, Rosmarinus officinalis (Rosemary) leaf extract, Citric acid, Tetrasodium glutamate diacetate, Tetramethyl acetyloctahydronaphthalenes, Limonene, Hexamethylindanopyran, Linalool, Linalyl acetate, Citrus limon peel oil [Citrus medica limonum (Lemon) peel oil], Acetyl cedrene, Pinene, Alpha-isomethyl ionone, Sodium benzoate, Potassium sorbate, CI 42090 [Blue 1], CI 61565 [Green 6].',
     images: {
       hero: 'immagini/mineral-infusions/siero-corpo-sensoriale-bifase-rigenerante/hero.webp',
+      card: 'immagini/mineral-infusions/siero-corpo-sensoriale-bifase-rigenerante/card.webp',
+      texture: 'immagini/mineral-infusions/siero-corpo-sensoriale-bifase-rigenerante/texture.webp',
       detail_1: 'immagini/mineral-infusions/siero-corpo-sensoriale-bifase-rigenerante/det-01.webp' } },
   { id: 'inn-kit', line: 'innovation', code: '7700', size: '30 ml - 10 gr', category: 'Viso — Detergente',
     it: { name: 'Kit Doppia Detersione', sub: 'Balsamo + Polvere',
@@ -644,6 +644,8 @@ window.PRODUCTS = [
     inci: 'BALSAMO STRUCCANTE – INGREDIENTS: Helianthus annuus (Sunflower) seed oil, Ethylhexyl palmitate, Glycerin, C15-19 alkane, Hydrogenated ethylhexyl olivate, Aqua [Water], Sucrose laurate, Ricinus communis (Castor) seed oil, Tocopherol, ascorbyl isostearate, Retinyl palmitate, Phytosterols, Beta-sitosterol, Glycine soja (Soybean) oil, Tocopheryl acetate, Sucrose palmitate, Squalene, Sucrose stearate, Linalool, Linalyl acetate, Coumarin, Hexyl cinnamal, Benzyl salicylate, Limonene, Parfum [Fragrance]. POLVERE DETERGENTE – INGREDIENTS: Oryza sativa (Rice) starch, Sodium cocoyl isethionate, Calcium carbonate, Trehalose, Sodium lauroyl glutamate, Inulin, Hydrolyzed verbascum thapsus flower, Niacinamide, Ascorbyl palmitate, Tocopherol, Rosmarinus officinalis (Rosemary) leaf extract, Caprylic/capric triglyceride, Helianthus annuus (Sunflower) seed oil, Caesalpinia spinosa gum, Glycerin, Lecithin, Sodium chloride, Parfum [Fragrance], Hexamethylindanopyran.',
     images: {
       hero: 'immagini/doppia-detersione/kit-doppia-detersione-viso-occhi-labbra/hero.webp',
+      card: 'immagini/doppia-detersione/kit-doppia-detersione-viso-occhi-labbra/card.webp',
+      texture: 'immagini/doppia-detersione/kit-doppia-detersione-viso-occhi-labbra/texture.webp',
       detail_1: 'immagini/doppia-detersione/kit-doppia-detersione-viso-occhi-labbra/det-01.webp' } },
 
   // EVERBY

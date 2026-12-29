@@ -16,7 +16,7 @@
   const DATA_URL = (() => {
     // Permette di usare datastore.js anche da pagine in /linee/
     const inSubfolder = location.pathname.includes('/linee/');
-    return (inSubfolder ? '../assets/data.json' : 'assets/data.json') + '?v=9';
+    return (inSubfolder ? '../assets/data.json' : 'assets/data.json') + '?v=10';
   })();
 
   let _data = null;
@@ -249,7 +249,6 @@ window.ATH_ATTIVI_EN = {
   'Olio Essenziale di Bergamotto': 'Bergamot Essential Oil',
   'Olio Essenziale di Neroli': 'Neroli Essential Oil',
   'Olio Essenziale di Patchouli': 'Patchouli Essential Oil',
-  'Olio Essenziale di Rosa': 'Rose Essential Oil',
   'Olio Puro di Baobab Biologico': 'Pure Organic Baobab Oil',
   'Olio di Argan': 'Argan Oil',
   'Olio di Argan Virgin 100%': '100% Virgin Argan Oil',

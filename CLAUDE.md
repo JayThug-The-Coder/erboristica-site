@@ -85,7 +85,7 @@ Colori: verde/forest `#2d3a2e`, gold `#c9a96e`, sage `#5a6b4e`
 
 | # | Linea | Prodotti | Attivi chiave | Palette visiva |
 |---|-------|----------|---------------|----------------|
-| 01 | Antietà Globale | 8 | Peptidi biomimetici, HA multimolecolare, rosa selvatica | Ambra scuro / driftwood editorial |
+| 01 | Antietà Globale | 8 | Peptidi biomimetici, HA multimolecolare, rosa selvatica | Verde giada e bianco, luminoso (`#2e9e82` su `#e9f5f0`) |
 | 02 | Estratti Botanici | 25 | Calendula, camomilla, echinacea, rosmarino, lavanda, melissa | Verde botanico |
 | 03 | Argan | 9 | Olio argan biologico estratto a freddo | Amber/gold, noci di argan, superficie sabbiosa |
 | 04 | Cocco & Monoï | 7 | Olio di cocco + monoï di Tahiti | Bianco/azzurro chiaro, tropicale |
@@ -94,13 +94,13 @@ Colori: verde/forest `#2d3a2e`, gold `#c9a96e`, sage `#5a6b4e`
 | 07 | Skincare Innovation | 12+ | Doppia Detersione (K-beauty), Pearls (microsfere), Mineral Infusions (bifasici) | Lavanda/viola (detersione), perle colorate (pearls), teal/acqua (infusions) |
 | 08 | Illumià | 2 | Niacinamide, vitamina C liposomiale, estratto liquirizia | Oro caldo/ocra |
 | 09 | Nutra Repair | 4 | Olio baobab, burro karité, ceramidi vegetali | Terracotta/ruggine arancio |
-| 10 | Uomo | 12 | Dopobarba, idratanti, detergenti, balsami | Navy scuro/gold, maschile |
+| 10 | Uomo | 12 | Dopobarba, idratanti, detergenti, balsami | Blu/grigio-blu, maschile (`#5a6e9a` su `#d4dce6`) |
 
 ---
 
 ### 2. Everby (dal 2024)
 K-beauty Gen Z con etica Athena's. Texture gel, formule waterless, packaging iridescente/teal.
-Colori: rosa `#e8a8b8`, teal/mint, iridescente.
+Colori: verde acqua/teal `#5fb6ab` e `#74d0c4` su sfondo `#eef6f4`, riflessi iridescenti. NON rosa.
 **Prodotti su erboristica.com (5):**
 - Cica Cloud
 - Milky Rice
@@ -120,7 +120,7 @@ Colori: rosa `#e8a8b8`, teal/mint, iridescente.
 
 ### 3. Kaley (dal 2022)
 Profumi roll-on in olio concentrato, senza alcol. 10ml, €19,60 cad.
-Colori: jewel-tone geometrici (teal, burgundy, purple, orange, ambra).
+Colori brand: magenta/bordeaux `#e58aa8` e `#a8385e` su sfondo `#f4e6ec`. Packaging jewel-tone geometrico (teal, burgundy, purple, orange, ambra) per le singole fragranze.
 **6 fragranze (+1):**
 - Crystal Rouge
 - Dark Sea
@@ -134,7 +134,7 @@ Colori: jewel-tone geometrici (teal, burgundy, purple, orange, ambra).
 
 ### 4. Sphea (dal 2025)
 Alta gamma. Tecnologia perle di biopolimeri marini che rilasciano il principio attivo per pressione.
-Colori: nero/bianco premium, gold.
+Colori: blu profondo `#4a6aa0` / `#1d3157` e bianco ghiaccio `#eef1f7` (come da `linee/sphea.html`). NON nero/oro.
 **5 sieri:**
 - Anti Pollution Face Serum (Ectoin)
 - Eyelift Perfector (Argireline + Uplevity)
@@ -147,11 +147,11 @@ Colori: nero/bianco premium, gold.
 ## VISUAL LANGUAGE DAL CATALOGO (JPG analizzati)
 
 ### Copertina catalogo
-4 quadranti: Antietà (ambra su legno galleggiante, moody), Everby (holographic teal), Kaley (scatola rosa Moka Rose), L'Erboristica Argan (gold).
+4 quadranti: Antietà (verde giada, luminoso), Everby (holographic teal), Kaley (scatola rosa Moka Rose), L'Erboristica Argan (gold).
 Titolo: "ATHENA'S ITALY MANUFACTURER SINCE 1969"
 
 ### Palette fotografica per linea
-- **Antietà**: dark moody editorial, sieri ambra su driftwood, molto premium
+- **Antietà**: verde giada e bianco, luminoso e pulito, molto premium
 - **Argan**: ambra/gold caldo, noci di argan, superficie sabbiosa
 - **Cocco/Monoï**: bianco/azzurro chiaro, estetica tropicale
 - **Mandorle Dolci**: rosa/soft rose, piedistalli ceramica, fiori
@@ -162,8 +162,8 @@ Titolo: "ATHENA'S ITALY MANUFACTURER SINCE 1969"
 - **Pearls Face Serum**: 3 sieri con perle colorate (rosa/blu/giallo) su superfici geometriche, molto premium
 - **Mineral Infusions**: teal/acqua, spray bifasici, splash d'acqua
 - **Everby**: holographic iridescente, teal/mint, spread Gen Z
-- **Kaley**: packaging jewel-tone geometrico (teal, burgundy, purple, orange), editoriale tropicale
-- **Uomo**: navy scuro/gold, editoriale maschile
+- **Kaley**: magenta/bordeaux, packaging jewel-tone geometrico (teal, burgundy, purple, orange), editoriale tropicale
+- **Uomo**: blu/grigio-blu, editoriale maschile
 
 ---
 

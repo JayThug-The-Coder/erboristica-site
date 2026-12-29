@@ -15,33 +15,33 @@
   --taupe: #a89a83;
   --bone: #dcd2bc;
 
-  /* Palette per linea (dal catalogo) */
-  --argan: #c9a96e;
-  --argan-bg: #f0e6d2;
-  --cocco: #e8dcc0;
-  --cocco-bg: #f5ecd8;
-  --mandorle: #d4b896;
-  --mandorle-bg: #f2e6d0;
-  --purysens: #a8b8a0;
-  --purysens-bg: #e4ebdf;
-  --antieta: #b89572;
-  --antieta-bg: #e8d8c4;
-  --illumia: #e8cfa0;
-  --illumia-bg: #f7ead0;
-  --nutra: #9a7a5a;
-  --nutra-bg: #e8d9c2;
-  --estratti: #7a8a6a;
-  --estratti-bg: #dfe5d3;
-  --uomo: #3a4a3a;
-  --uomo-bg: #d8dcd0;
-  --innovation: #2a2a2a;
-  --innovation-bg: #e5e0d6;
-  --everby: #e8a8b8;
-  --everby-bg: #f5e0e6;
-  --kaley: #8a5a3a;
-  --kaley-bg: #ead8c8;
-  --sphea: #1a1a1a;
-  --sphea-bg: #e8e4dc;
+  /* Palette per linea: accento + tinta chiara (allineata a linee/linea.html e pagine brand) */
+  --argan: #a8842c;
+  --argan-bg: #f2e2ab;
+  --cocco: #3a8aa0;
+  --cocco-bg: #cfe6ee;
+  --mandorle: #b87860;
+  --mandorle-bg: #f0d8cd;
+  --purysens: #5a7a9a;
+  --purysens-bg: #cdddee;
+  --antieta: #2e9e82;
+  --antieta-bg: #e9f5f0;
+  --illumia: #b8902c;
+  --illumia-bg: #f0e1a4;
+  --nutra: #a8703c;
+  --nutra-bg: #ecd6bf;
+  --estratti: #5a7a4a;
+  --estratti-bg: #d6e6c8;
+  --uomo: #5a6e9a;
+  --uomo-bg: #d4dce6;
+  --innovation: #8a5ac0;
+  --innovation-bg: #ddd0ee;
+  --everby: #5fb6ab;
+  --everby-bg: #eef6f4;
+  --kaley: #a8385e;
+  --kaley-bg: #f4e6ec;
+  --sphea: #4a6aa0;
+  --sphea-bg: #eef1f7;
 
   /* Typography */
   --serif: 'Cormorant Garamond', 'Playfair Display', Georgia, serif;

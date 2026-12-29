@@ -6,6 +6,45 @@
 
 ---
 
+# Sessione 29 Dicembre 2026 — Hero L'Erboristica dallo shop, allineamento Everby
+
+**Stato: SOLO LOCALE, nessun commit/push. Verificato in preview :8088 (desktop, IT+EN).**
+
+- [x] **59 `hero.webp` L'Erboristica** sostituite con quelle di `Desktop/erboristica-shop/foto-prodotti/` (le altre 11 erano già identiche). Kaley, Sphea ed Everby non toccati. I 7 Antietà nello shop esistono solo a 900x1200.
+- [x] **Everby**: i singoli di everby.it sono 11 e nel repo ci sono tutti. Don't Call Me Panda 15 -> **12 ml** (come confezione ed everby.it); CityProof 365 aggiunto a `EVERBY_COPY` (card correlati) e scheda attivo **Ectoina** IT+EN in `prodotto.html`; routine: ordine Feel Butter · Cica Cloud.
+- [x] Versioni: `app.js?v=17`, `data.js?v=9`, `data-inline.js?v=10`, `datastore.js?v=12`, `search-data.js?v=4`, `tokens.css?v=3`, `data.json?v=10`; foto hero `?v=4` in `prodotto.html`, `?v=7` in `linee/linea.html`.
+
+- [x] **CityProof 365, nuova hero** (Higgsfield `gpt_image_2_5`, high, 2k, reference: vecchia hero + hero Panda): packaging acqua più tenue, come Don't Call Me Panda.
+- [x] **Link "Acquista su everby.it"** (`.pd-hero__cta` in `prodotto.html`): da Inter a Cormorant corsivo, come il sottotitolo.
+
+**Decisione utente:** i 6 kit/pack combo di everby.it (Water Gang, Clean Start, Daily Three, Pore Patrol, Eye Team, Glow Squad) **NON vanno su athenas.it**, solo prodotti singoli.
+
+**Scoperta:** athenas.it (nginx) serve file del **31 luglio 2026**: 10 Everby, senza CityProof. Il push aggiorna solo Netlify; per athenas.it serve il caricamento sull'hosting.
+
+**Se voglio cambiare X -> Y:** foto hero -> `immagini/<linea>/<prodotto>/hero.webp` + bump `?v=` nei due file sopra; testo card correlati Everby -> `EVERBY_COPY` in `prodotto.html`; scheda di un attivo -> dizionari IT ed EN + `ING_KEY_MAP` in `prodotto.html`.
+
+---
+
+## Seconda parte (29 dic): foto di linea, Estratti avorio, card con texture
+
+- [x] **Illumià**: `det-01-en.webp` (BEFORE/AFTER) accanto a `det-01.webp`; campo `images.detail_1_en` in `data.json`, la foto cambia con la lingua.
+- [x] **Everby**: foto della borsa a righe dello shop in `linee.html` (`cover-generale.jpg`) e in `linee/everby.html` (`hero-borsa.jpg`, stesso scatto con il fondo prolungato a sinistra perché logo e testi restino leggibili).
+- [x] **Mineral Infusions**: foto lilla/turchese dello shop in card e testata della linea Skincare Innovation (`immagini/mineral-infusions/card.jpg`, `hero.jpg`; prima si usavano file in `pearls/`).
+- [x] **Estratti Botanici**: foto avorio dello shop; palette da verde a bianco sporco (tint `#f3eee4`, accento `#6f6656`) in `app.js`, `linea.html`, `erboristica.html`, `prodotto.html`; tolte le tinte per singolo prodotto (`productTints`).
+- [x] **Rosa Essenziale eliminata** (crema e olio corpo): dati, testi, ricerca, sitemap; i vecchi URL `/product/...` puntano alla linea Estratti. Estratti ora ha 14 prodotti.
+- [x] **Card di linea** (tutte le linee L'Erboristica): `images.card`, prodotti alla stessa scala e sulla stessa base; 4 per fila, card più basse, entrano in una schermata da 680 px.
+- [x] **Foto texture** (`images.texture`, 68 prodotti, dallo shop): nella card al passaggio del cursore o con lo scorrimento del dito; in `prodotto.html` con le freccine.
+- [x] **Purysens**: foto di linea dello shop (azzurro più grigio) in `immagini/purysens/{card,cover,hero}.jpg` (`?v=2`); titolo chiaro e velo più scuro su mobile in `linea.html`. Le foto dei singoli prodotti erano già quelle dello shop.
+- [x] Tolto "Miele e Camomilla" / "Honey and Chamomile" dal testo della linea Estratti (`data.js`).
+- [x] **Bug card**: dopo il passaggio del cursore restava la texture. Causa: `[data-reveal].is-visible img { opacity: 1 }` in `tokens.css` vince sui selettori a una o due classi; le foto sovrapposte dentro un `data-reveal` vanno nascoste con un selettore più specifico.
+- [x] Conteggio prodotti in `linee/erboristica.html` letto da `data-inline.js` (prima dai dati vecchi di `data.js`: Estratti risultava 5).
+
+**Decisione:** le card usano un file a parte (`card.webp`) e non `hero.webp`. Perché: le hero hanno scale e orizzonti diversi e con il solo CSS non si allineano. Le card vengono da `erboristica-shop/tools/build_cards.py`; quelle Antietà sono ritagli della hero.
+
+**Se voglio cambiare X -> Y:** foto della card -> `card.webp` del prodotto + `?v=7` in `linee/linea.html`; foto texture -> `texture.webp` + `?v=1` in `linee/linea.html` e `prodotto.html`; colore Estratti -> i quattro file sopra.
+
+---
+
 # Sessione 8 Ottobre 2026 — Audit completo del sito live + fix SEO schede, CityProof 365, versioning asset
 
 **Stato: tutto SOLO LOCALE, nessun commit/push. Verificato in preview :8088 (110 URL `?id=` testati via iframe: title, description, canonical, schema, nessun noindex errato). Il confronto file-per-file con www.athenas.it del 8 ott mostrava il repo identico al live (tranne `contatti.html`), quindi la nota "15 lug NON ancora pushato" qui sotto è superata.**

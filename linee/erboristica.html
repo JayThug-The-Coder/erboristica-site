@@ -13,7 +13,7 @@
 <link rel="preload" href="../assets/fonts/cormorant-garamond-400-italic-latin.woff2" as="font" type="font/woff2" crossorigin/>
 <link rel="preload" href="../assets/fonts/fraunces-200-italic-latin.woff2" as="font" type="font/woff2" crossorigin/>
 <link rel="stylesheet" href="../assets/fonts.css"/>
-<link rel="stylesheet" href="../assets/tokens.css?v=2"/>
+<link rel="stylesheet" href="../assets/tokens.css?v=3"/>
 
 <style>
   .eh { min-height: 100vh; padding: 160px clamp(20px,4vw,60px) 100px; background: linear-gradient(160deg, #3e4a3a 0%, #2d3a2e 55%, #202e21 100%); color: var(--cream); display:flex; align-items:flex-end; position:relative; overflow:hidden; }
@@ -333,9 +333,10 @@
   </div>
 </section>
 
-<script src="../assets/vendor/lenis.min.js" defer></script><script src="../assets/data.js?v=8"></script>
-<script src="../assets/search-data.js?v=3" defer></script>
-<script src="../assets/app.js?v=16"></script>
+<script src="../assets/vendor/lenis.min.js" defer></script><script src="../assets/data.js?v=9"></script>
+<script src="../assets/data-inline.js?v=10"></script>
+<script src="../assets/search-data.js?v=4" defer></script>
+<script src="../assets/app.js?v=17"></script>
 <script>
   // Override nav paths for subfolder
   window.renderTopbar = (function(orig) {
@@ -360,7 +361,8 @@
   document.querySelector('.topbar').classList.add('topbar--light');
 
   // Conteggio reale dalle schede prodotto effettive (window.PRODUCTS)
-  const lineCount = (id) => (window.PRODUCTS || []).filter(p => p.line === id).length;
+  const lineCount = (id) => ATH_DATA_JSON.products.filter(p => p.line === id).length
+    || PRODUCTS.filter(p => p.line === id).length;
 
   const LINE_IMGS = {
     argan:      '../immagini/argan/card.jpg',
@@ -368,11 +370,11 @@
     mandorle:   '../immagini/mandorle/card.jpg',
     antieta:    '../immagini/antieta/card.jpg',
     illumia:    '../immagini/illumia/card.jpg',
-    purysens:   '../immagini/purysens/card.jpg',
+    purysens:   '../immagini/purysens/card.jpg?v=2',
     nutra:      '../immagini/nutra/card.jpg',
-    estratti:   '../immagini/estratti/card.jpg',
+    estratti:   '../immagini/estratti/card.jpg?v=2',
     uomo:       '../immagini/uomo/card.jpg',
-    innovation: '../immagini/pearls/card.jpg',
+    innovation: '../immagini/mineral-infusions/card.jpg?v=2',
   };
 
   const lines = LINES.filter(l => l.brand === 'erboristica');
@@ -382,7 +384,7 @@
   // Tint chiaro per linea (coerente con prodotto.html e linea.html)
   const lineTints = {
     antieta: '#e9f5f0', argan: '#f2e2ab', cocco: '#cfe6ee', mandorle: '#f0d8cd',
-    illumia: '#f0e1a4', purysens: '#cdddee', nutra: '#ecd6bf', estratti: '#d6e6c8',
+    illumia: '#f0e1a4', purysens: '#cdddee', nutra: '#ecd6bf', estratti: '#f3eee4',
     uomo: '#d4dce6', innovation: '#ddd0ee', pearls: '#e2d2ee',
     'mineral-infusions': '#cce8ec', 'doppia-detersione': '#dacfec',
   };
@@ -390,7 +392,7 @@
   // e "Scopri" prendono il colore della linea invece del gold sabbia.
   const lineAccents = {
     antieta: '#2e9e82', argan: '#a8842c', cocco: '#3a8aa0', mandorle: '#b87860',
-    illumia: '#b8902c', purysens: '#5a7a9a', nutra: '#a8703c', estratti: '#5a7a4a',
+    illumia: '#b8902c', purysens: '#5a7a9a', nutra: '#a8703c', estratti: '#6f6656',
     uomo: '#5a6e9a', innovation: '#8a5ac0', pearls: '#8a5ac0',
     'mineral-infusions': '#3a9aa6', 'doppia-detersione': '#7a60a8',
   };
